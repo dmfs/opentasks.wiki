@@ -9,7 +9,7 @@ Post your experiences of different combinations below.
 
 ###In J-Pilot
 1. in _File / Preferences / ToDo_ decide if you want to _Hide Completed ToDos_ to make a smaller file by potentially skipping completed entries upon export.
-1. in the **ToDo List**, select _File / Export_ as _iCaldendar_ file
+1. in the **ToDo List**, select _File / Export_ as _iCaldendar_
 1. remember where you save the .ics file
 
 ###In Kontact
