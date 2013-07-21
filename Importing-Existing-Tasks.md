@@ -5,7 +5,7 @@ Usually you already have the file on your desktop PC and importing them on your 
 Post your experiences of different combinations below.
 
 
-## Palm & J-Pilot on Linux desktop -> ownCloud, Android Tasks & Kontact
+## Palm & J-Pilot on Linux desktop -> [ownCloud](http://dmfs.org/wiki/index.php?title=OwnCloud), Android Tasks & [Kontact](http://kontact.org)
 
 ###In J-Pilot
 1. in _File/Preferences/ToDo_ decide if you want to _Hide Completed ToDos_ to make a smaller file by potentially skipping completed entries upon export.
