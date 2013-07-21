@@ -15,7 +15,7 @@ Post your experiences of different combinations below.
 ###In Kontact
 (while I use Kontact, any application that can access the ownCloud data and import iCalendar files should be OK)
 
-1. in the **Calendar** view, select _File/Import/Import Calendar..._
+1. in the **To-do List** view, select _File/Import/Import Calendar..._
 1. select the file you saved in the previous step
 1. I strongly suggest you import into a separate Calendar until Android Tasks and CalDAV-Sync are out of beta. The former displays multiple ToDo lists just fine and it's a lot easier if you can delete a whole calendar full of an failed ToDo test without affecting your calendar entries.
 
