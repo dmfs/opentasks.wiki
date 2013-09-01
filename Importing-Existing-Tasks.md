@@ -4,8 +4,9 @@ Usually you already have the file on your desktop PC and importing them on your 
 
 Post your experiences of different combinations below.
 
+# Using J-Pilot until now
 
-## Palm & J-Pilot on Linux desktop -> [ownCloud](http://dmfs.org/wiki/index.php?title=OwnCloud), Android Tasks & [Kontact](http://kontact.org)
+## Palm & J-Pilot on Linux desktop via Kontact -> [ownCloud](http://dmfs.org/wiki/index.php?title=OwnCloud), Android Tasks & [Kontact](http://kontact.org)
 
 ###In J-Pilot
 1. in _File / Preferences / ToDo_ decide if you want to _Hide Completed ToDos_ to make a smaller file by potentially skipping completed entries upon export.
@@ -21,3 +22,8 @@ Post your experiences of different combinations below.
 
 ###In Android Tasks
 import the calendar after your desktop application has finished the import **and synced to the ownCloud backend**. The easiest way to check this of for you to log into your ownCloud web interface and switch to the Tasks app.
+
+## import via Evolution
+finding myself unable to multi-select tasks in Kontact (for deletion, but maybe I just operated Kontact wrong), I had a brief try with Evolution. But on import, not all of of my 360ish Tasks seem to have made it in . Plus I found it's offered level of task priorities too short. So I went back to Kontact.
+
+If you bothered to make an import into Evolution and were successful, please update this section.
