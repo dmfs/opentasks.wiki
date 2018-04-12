@@ -17,7 +17,7 @@ Post your experiences of different combinations below.
    ```sh
    adb reverse tcp:5232 tcp:5232
    ```
-8. The steps here onward assume you chose to install CalDAV-Sync, because it works, at the moment of writing, out of the box. DAVDroid was originally tested and wasn't successful in integrating with other Android applications and services. Also default configuration.
+8. The steps here onward assume you chose to install CalDAV-Sync, because it works, at the moment of writing, out of the box. Although it can be _a little buggy_. DAVDroid was originally tested and wasn't successful in integrating with other Android applications and services. Also default configuration.
 9. Continue by opening CalDAV-Sync application.
 10. Add CalDAV account.
    * `Server name or URL` : `http://localhost:5232`
