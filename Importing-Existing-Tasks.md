@@ -4,38 +4,34 @@ Usually you already have the file on your desktop PC and importing them on your 
 
 Post your experiences of different combinations below.
 
-# With [Radicale](http://radicale.org/documentation/)
+# With [CalDAV-Sync](https://play.google.com/store/apps/details?id=org.dmfs.caldav.lib) and [Radicale](http://radicale.org/documentation/)
 1. Do some research, check that this guide is not obsolete and if there are better options. Write them down.
 2. Install CalDAV server, [Radicale](http://radicale.org/documentation/) to the server / slave device.
 3. Install [required client(s)](http://radicale.org/clients/) to the client / master device.
    * [CalDAV-Sync](https://play.google.com/store/apps/details?id=org.dmfs.caldav.lib)
    * [DAVdroid](https://www.davdroid.com/download/)
-4. Do reverse port-forwarding with ADB to get around firewalls and other restrictions for the first try.
+4. Start Radicale.
+5. Login to the web UI at http://localhost:5232
+6. Add a collection for testing.
+7. Do reverse port-forwarding with ADB to get around firewalls and other restrictions for the first try.
    ```sh
    adb reverse tcp:5232 tcp:5232
    ```
-5. The steps here onwards assume you chose to install DAVdroid, because it has more modern UI. But you can however choose to follow along anyways. CalDAV is also tested.
-6. Continue by opening DAVDroid
-7. Add an account by clicking the floating `+`-button.
-8. `Login with URL and user name`
-   * `Base URL` : `http://localhost:5232`
+8. The steps here onward assume you chose to install CalDAV-Sync, because it works, at the moment of writing, out of the box. DAVDroid was originally tested and wasn't successful in integrating with other Android applications and services. Also default configuration.
+9. Continue by opening CalDAV-Sync application.
+10. Add CalDAV account.
+   * `Server name or URL` : `http://localhost:5232`
+   * `Use SSL` : No
    * `User name` : anything but empty
    * `Password` : anything but empty
-9. `Contact group method` : `Groups are per-contact categories`
+9. Select the test collection for synchronization.
 10. Now we are talking... literally.
-   If you came this far without getting caught to any issues, you have successfully made a connecting with DAVDroid and Radical, Android phone and Linux desktop (assumably).
-11. Test the connection by fiddling around with the client app and server's web client `http://localhost:5232`.
-12. Continue by creating new collections, calendars or task lists under the account.
-13. They should become visible to Radical web client as well as to OpenTasks.
-14. Congratulations!
-15. Finalizing the setup:
 
-   * Opening the ports
-   * Autostart
-   * Configuring auto-sync
+    If you came this far without getting caught to any issues, you have successfully made a connecting with CalDAV-Sync and Radical, Android phone and Linux desktop (assumably).
 
-   ... etc. is heavily dependant on your systems / setups and other factors, so I leave them to you or someone else to write down.
-
+11. Now the created collections should be visible to Radical web client as well as to OpenTasks.
+12. If so, congratulations!
+13. Finalizing the setup: opening the ports, autostart, configuring auto-sync, etc. is heavily different on different systems and setups, so I leave them to you. Or someone can try to write them down.
 
 # Using J-Pilot until now
 
