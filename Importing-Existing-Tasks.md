@@ -5,6 +5,7 @@ Usually you already have the file on your desktop PC and importing them on your 
 Post your experiences of different combinations below.
 
 # With [Radicale](http://radicale.org/documentation/)
+1. Do some research, check that this guide is not obsolete and if there are better options. Write them down.
 2. Install CalDAV server, [Radicale](http://radicale.org/documentation/) to the server / slave device.
 3. Install [required client(s)](http://radicale.org/clients/) to the client / master device.
    * [CalDAV-Sync](https://play.google.com/store/apps/details?id=org.dmfs.caldav.lib)
