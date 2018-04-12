@@ -4,6 +4,38 @@ Usually you already have the file on your desktop PC and importing them on your 
 
 Post your experiences of different combinations below.
 
+# With [Radicale](http://radicale.org/documentation/)
+2. Install CalDAV server, [Radicale](http://radicale.org/documentation/) to the server / slave device.
+3. Install [required client(s)](http://radicale.org/clients/) to the client / master device.
+   * [CalDAV-Sync](https://play.google.com/store/apps/details?id=org.dmfs.caldav.lib)
+   * [DAVdroid](https://www.davdroid.com/download/)
+4. Do reverse port-forwarding with ADB to get around firewalls and other restrictions for the first try.
+   ```sh
+   adb reverse tcp:5232 tcp:5232
+   ```
+5. The steps here onwards assume you chose to install DAVdroid, because it has more modern UI. But you can however choose to follow along anyways. CalDAV is also tested.
+6. Continue by opening DAVDroid
+7. Add an account by clicking the floating `+`-button.
+8. `Login with URL and user name`
+   * `Base URL` : `http://localhost:5232`
+   * `User name` : anything but empty
+   * `Password` : anything but empty
+9. `Contact group method` : `Groups are per-contact categories`
+10. Now we are talking... literally.
+   If you came this far without getting caught to any issues, you have successfully made a connecting with DAVDroid and Radical, Android phone and Linux desktop (assumably).
+11. Test the connection by fiddling around with the client app and server's web client `http://localhost:5232`.
+12. Continue by creating new collections, calendars or task lists under the account.
+13. They should become visible to Radical web client as well as to OpenTasks.
+14. Congratulations!
+15. Finalizing the setup:
+
+   * Opening the ports
+   * Autostart
+   * Configuring auto-sync
+
+   ... etc. is heavily dependant on your systems / setups and other factors, so I leave them to you or someone else to write down.
+
+
 # Using J-Pilot until now
 
 ## Palm & J-Pilot on Linux desktop via Kontact -> [ownCloud](http://dmfs.org/wiki/index.php?title=OwnCloud), Android Tasks & [Kontact](http://kontact.org)
@@ -15,6 +47,13 @@ Post your experiences of different combinations below.
 
 ### In Kontact
 (while I use Kontact, any application that can access the ownCloud data and import iCalendar files should be OK)
+
+<!--
+NOTE (Jesse Sivonen, @joas8211)
+The following steps seems to be obsolete or incorrect.
+I can't find the mentioned import option in Kontact.
+The application is seemingly also broken when used with Linux Mint 18.1, Linux 4.5.7 and i3.
+-->
 
 1. in the **To-do List** view, select _File / Import / Import Calendar..._
 1. select the file you saved in the previous step
