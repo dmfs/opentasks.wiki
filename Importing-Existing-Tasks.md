@@ -5,7 +5,10 @@ Usually you already have the file on your desktop PC and importing them on your 
 Post your experiences of different combinations below.
 
 # With [CalDAV-Sync](https://play.google.com/store/apps/details?id=org.dmfs.caldav.lib) and [Radicale](http://radicale.org/documentation/)
-1. Do some research, check that this guide is not obsolete and if there are better options. Write them down.
+1. Do some research, check that this guide is not obsolete (`2018-04-13`).
+
+   If there are better options. Write them down.
+
 2. Install CalDAV server, [Radicale](http://radicale.org/documentation/) to the server / slave device.
 3. Install [required client(s)](http://radicale.org/clients/) to the client / master device.
    * [CalDAV-Sync](https://play.google.com/store/apps/details?id=org.dmfs.caldav.lib)
@@ -31,7 +34,16 @@ Post your experiences of different combinations below.
 
 11. Now the created collections should be visible to Radical web client as well as to OpenTasks.
 12. If so, congratulations!
-13. Finalizing the setup: opening the ports, autostart, configuring auto-sync, etc. is heavily different on different systems and setups, so I leave them to you. Or someone can try to write them down.
+13. Finalizing the setup: opening the ports, autostart, configuring auto-sync, etc. is heavily different on different systems and setups, so I leave them to you. Or someone can try to write them down. I'm done.
+
+## Test results
+This method was tested `2018-04-13` with `Linux Mint 18.1`, `64-bit`, `Linux 4.5.7-generic` and `Google LG Nexus 5X` with a modified `Android 7.1.2`, `N2G48C`.
+1. Successfully followed the guide.
+2. Created a fully featured task in OpenTasks which was successfully synchronized to Radical.
+3. Deleted the CalDAV account.
+   -> Task and collection vanished from the device.
+5. Re-added the same CalDAV account.
+   -> After timed sync the test task was fully restored.
 
 # Using J-Pilot until now
 
