@@ -37,7 +37,7 @@ Post your experiences of different combinations below.
 13. Finalizing the setup: opening the ports, autostart, configuring auto-sync, etc. is heavily different on different systems and setups, so I leave them to you. Or someone can try to write them down. I'm done.
 
 ## Test results
-This method was tested `2018-04-13` with `Linux Mint 18.1`, `64-bit`, `Linux 4.5.7-generic` and `Google LG Nexus 5X` with a modified `Android 7.1.2`, `N2G48C`.
+This method was tested `2018-04-13` with `Linux Mint 18.1`, `64-bit`, `Linux 4.5.7-generic` and `Google LG Nexus 5X` with a modified `Android 7.1.2`, `N2G48C`. Using Google Play as application source.
 1. Successfully followed the guide.
 2. Created a fully featured task in OpenTasks which was successfully synchronized to Radical.
 3. Deleted the CalDAV account.
